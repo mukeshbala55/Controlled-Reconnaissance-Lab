@@ -1,8 +1,0 @@
-Add Mukesh B's original practical screenshots here:
-- Linux environment, file management, permissions, users/groups and processes
-- DNS and WHOIS
-- Local server and Nmap results
-- Wireshark capture
-- Burp HTTP history and Repeater
-- ZAP scan results
-Review screenshots for sensitive information before publishing.
